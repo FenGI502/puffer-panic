@@ -3,7 +3,9 @@
 **两只河豚，一个越缩越小的绳圈。谁会先松手？**
 
 <p align="center">
-  <a href="https://fengi502.github.io/puffer-panic/"><b>▶ 立即在线试玩</b></a>
+  <a href="https://fengi502.github.io/puffer-panic/"><b>▶ 立即试玩</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://11i.xyz/fengi502/puffer-panic"><b>🌐 iuiu 联机版（含好友联机）</b></a>
 </p>
 
 ![河豚碰碰 Puffer Panic! 游戏画面](media/zh-landscape.png)
@@ -27,7 +29,7 @@
 - 版本：**v0.2**
 - 技术：原生 HTML、CSS、JavaScript 与 Canvas，无需构建、无需后端，打开网页即可玩。
 - 本 GitHub Pages 版本包含 **人机练习** 与 **同屏双人** 两种模式，完全在浏览器本地运行。
-- **好友联机** 需要在 [iuiu](https://11i.xyz) 平台托管并由平台注入 SDK 配置，因此在 GitHub Pages 上不会显示联机入口；联机版请以 iuiu 平台发布的页面为准。
+- **好友联机** 需要在 [iuiu](https://11i.xyz) 平台托管并由平台注入 SDK 配置，因此在 GitHub Pages 上不会显示联机入口。想和好友联机，请打开 **[iuiu 平台的在线版本](https://11i.xyz/fengi502/puffer-panic)**，选择「好友联机」创建私人房间并分享邀请链接或房间号。
 
 ## 本地运行
 
@@ -63,9 +65,9 @@ Your friend is puffing up. Do you hit first, or brace for the bump and catch the
 
 Hold **A** to puff up and resist a hit. Release to dash — your puffer aims for you, and a full puff launches on its own. Hold through recovery to queue your next puff. After six seconds the rope starts closing in. Push your rival's center past the rope to score — first to three wins!
 
-**Play:** <https://fengi502.github.io/puffer-panic/>
+**Play:** <https://fengi502.github.io/puffer-panic/> · **Online multiplayer (iuiu):** <https://11i.xyz/fengi502/puffer-panic>
 
-This GitHub Pages build features **Solo (vs AI)** and **Local 2P** (Gold: `A`, Coral: `L`; on touchscreens, each player holds their own side). Online private rooms require hosting on the iuiu platform with its SDK configuration, so the Online option is not shown in this build.
+This GitHub Pages build features **Solo (vs AI)** and **Local 2P** (Gold: `A`, Coral: `L`; on touchscreens, each player holds their own side). Online private rooms require hosting on the iuiu platform with its SDK configuration, so the Online option is not shown in this build — play the iuiu version linked above to invite a friend to a private room.
 
 Built with plain HTML, CSS, JavaScript and Canvas. No build step, no backend — just open the page and play. Requires a modern desktop or mobile browser.
 
